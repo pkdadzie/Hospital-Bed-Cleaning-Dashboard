@@ -45,7 +45,7 @@ Provides a high-level snapshot of cleaning efficiency and turnaround performance
 - Delay impact in minutes  
 
 **Screenshot:**  
-`/images/Operational_Overview.jpg`
+![Overview](/images/Overview.jpg)
 
 ---
 
@@ -59,7 +59,7 @@ Breaks down cleaning activity by:
 - Total cleans by hour, shift, and cleaning duration  
 
 **Screenshot:**  
-`/images/Units_and_Process.jpg`
+![Units and Processes](/images/Units%20and%20Processes.jpg)
 
 ---
 
@@ -72,7 +72,7 @@ Highlights behavioral and operational patterns:
 - Temporal patterns (hourly, daily, shift-based)  
 
 **Screenshot:**  
-`/images/Patterns_and_Workforce.jpg`
+![Patterns and Workforce](/images/Patterns%20and%20Workforce.jpg)
 
 ---
 
@@ -84,7 +84,7 @@ Focuses on isolations, protocols, and delays:
 - Protocol-related cleaning distribution  
 
 **Screenshot:**  
-`/images/Delays_and_Special_Cleaning.jpg`
+![Delays and Special Cleaning](/images/Delay%20Reasons%20and%20Special%20Cleaning.jpg)
 
 ---
 
