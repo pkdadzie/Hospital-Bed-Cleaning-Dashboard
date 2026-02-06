@@ -46,25 +46,10 @@ Provides a high-level snapshot of cleaning efficiency and turnaround performance
 
 **Screenshot:**  
 ![Overview](/images/Overview.jpg)
-
 ---
 
 ### **📌 Page 2 — Units & Process Breakdown**
-Breaks down cleaning activity by:
-- Department type (ICU, Med/Surg, Behavioral Health, L&D, etc.)  
-- Priority  
-- Location  
-- Detailed time components (request→assign, assign→start, cleaning, post-clean idle)  
-- Technicians completing tasks  
-- Total cleans by hour, shift, and cleaning duration  
-
-**Screenshot:**  
-![Units and Processes](/images/Units%20and%20Processes.jpg)
-
----
-
-### **📌 Page 3 — Patterns & Workforce**
-Highlights behavioral and operational patterns:
+ Highlights behavioral and operational patterns:
 - Cleaning trends by month, year, and location  
 - Cleaning target compliance by department  
 - Department-level median cleaning times  
@@ -72,8 +57,22 @@ Highlights behavioral and operational patterns:
 - Temporal patterns (hourly, daily, shift-based)  
 
 **Screenshot:**  
-![Patterns and Workforce](/images/Patterns%20and%20Workforce.jpg)
+![Units and Processes](/images/Units%20and%20Processes.jpg)
+---
 
+### **📌 Page 3 — Patterns & Workforce**
+Breaks down cleaning activity by:
+- Department type (ICU, Med/Surg, Behavioral Health, L&D, etc.)  
+- Priority  
+- Location  
+- Detailed time components (request→assign, assign→start, cleaning, post-clean idle)  
+- Technicians completing tasks  
+- Total cleans by hour, shift, and cleaning duration 
+
+
+
+**Screenshot:**  
+![Patterns and Workforce](/images/Patterns%20and%20Workforce.jpg)
 ---
 
 ### **📌 Page 4 — Delays & Special Cleaning**
@@ -112,9 +111,7 @@ Focuses on isolations, protocols, and delays:
 ---
 
 ## 📬 Contact
-Created by **Paul Dadzie**  
-*pdadzie@protonmail,com*
-
+Created by **Paul Dadzie**  *pdadzie@protonmail.com*
 ---
 
 
